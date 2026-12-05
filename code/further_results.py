@@ -61,7 +61,7 @@ def part_c():
         print(f"C) cohort eta={eta}: f={e['f']:.5f}", flush=True)
     res = minimize_scalar(lambda u: -fee_param(u, q, rule="cohort")["f"], bounds=(0.4, 1.1), method="bounded",
                           options=dict(xatol=1e-4))
-    print(f"   largest fee under cohort balance: f={-res.fun:.4f} at eta={res.x:.3f} (f(0)=1.03222)")
+    print(f"   largest fee under cohort balance: f={-res.fun:.4f} at eta={res.x:.3f}")
 
 
 def part_d():
@@ -73,7 +73,7 @@ def part_d():
     dm = (pursue(p, mq + h)["tau"] - pursue(p, mq - h)["tau"]) / (2 * h)
     dt = (pursue(P(theta=2 + 1e-4), mq)["tau"] - pursue(P(theta=2 - 1e-4), mq)["tau"]) / 2e-4
     Mp = (q * mq * dm + dt / (1 + p.r * mq)) / dm
-    print(f"D) high mass {mass}: m={mq:.4f}; M' from the formula={Mp:.4f} (finite difference: -2.3148)")
+    print(f"D) high mass {mass}: m={mq:.4f}; M' from the formula={Mp:.4f}")
 
 
 def part_e():

@@ -1,0 +1,15 @@
+eta=0, date balance: m0=4.756534 dates=38.14409,38.76409 kappa=1.00000 f=1.03661 M=4.80584 R=0.010366
+eta=0, cohort balance: m0=4.756534 dates=38.14409,38.76409 kappa=0.59002 f=1.03222 M=4.78550 R=0.006090
+f(eta), q=0.01, theta=2, date balance
+   eta= 0.05: f=1.18729 M=9.4939 tau=0.3272
+   eta= 0.10: f=1.25700 M=11.8687 tau=0.3568
+   eta= 0.20: f=1.35156 M=15.4432 tau=0.3798
+   eta= 0.35: f=1.44155 M=19.6272 tau=0.3915
+   eta= 0.50: f=1.49320 M=23.1290 tau=0.3948
+   eta= 0.80: f=1.50523 M=29.0397 tau=0.3930
+   eta= 1.00: f=1.44603 M=32.4607 tau=0.3892
+   eta= 1.10: f=1.39433 M=34.0550 tau=0.3869
+   eta= 1.30: f=1.24111 M=37.0463 tau=0.3820
+   eta= 1.50: f=1.01170 M=39.8034 tau=0.3766
+   f=1.3: eta=0.14026 M=13.4307 tau=0.3690 indifference checked with the direct solver=-2.32e-10
+   f=1.3: eta=1.23336 M=36.0771 tau=0.3837 indifference checked with the direct solver=-9.12e-11

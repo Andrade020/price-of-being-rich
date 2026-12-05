@@ -11,12 +11,13 @@ Requirements: Python 3 with numpy, scipy and matplotlib. Commands are run from t
 | Item in the paper | Command |
 |---|---|
 | Tables 1 and 2, slopes and largest transfers | `python reproduce.py` |
-| Table 3, risk aversion 10, two incomes, abundant status | `python reproduce.py` |
+| Table 3, the example with risk aversion 10, two incomes (Section 6 and Supplement S.6), abundant status | `python reproduce.py` |
+| Fee at effective taste zero (Section 6) and Supplement S.3 | `cd code && python fee_parametrization.py` |
 | Figures 1 and 2 (written to `figures/`) | `python reproduce.py figures` |
 | Supplement S.1 (300 draws, risk aversion above one) | `cd code && python sigma_draws.py 300 7` |
 | Supplement S.2 (5000 draws, risky careers) | `cd code && python careers_draws.py 5000 20261205` |
 | Supplement S.4, global search of Section 4, bound of Theorem 4(a) | `cd code && python transition_and_search.py` |
-| Numbers after Propositions 1, 3, 4, 6 and 7; turning points in Appendix D | `cd code && python further_results.py` |
+| Numbers after Propositions 1, 3, 4 and 6; turning points in Appendix D | `cd code && python further_results.py` |
 | Supplement S.5 (finitely many agents, exact quantiles) | `cd code && python finite_population.py` |
 
 `python reproduce.py` takes more than ten minutes on a modest laptop, and the two sets of random draws take hours. Logs of the other runs are in `logs/`.
@@ -46,7 +47,7 @@ The files prove elementary algebraic and real-analysis steps used in the proofs.
 | | `mirrored_dates`, `sinh_mul_lt`, `mirrored_sum_lt_two` | Proposition 4: the step giving a + b > T |
 | | `sinh_div_lt`, `present_value_per_year` | Proposition 4: from a + b > T to kappa < 1 |
 | `Careers.lean` | `entry_term_bound` | Theorem 5(a), Appendix C: the final bound on the entry term |
-| | `gamble_width`, `local_criterion` | Proposition 7 |
+| | `gamble_width`, `local_criterion` | Proposition 6 |
 | | `log_stability`, `sqrt_sum_sq_le` | Lemma 3: the pointwise inequalities |
 
 ## License

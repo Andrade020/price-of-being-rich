@@ -1,7 +1,7 @@
 /-
 Risky careers: the chain of inequalities that gives concavity above the income at which
 pursuit begins (Theorem 5(a), appendix C) and the algebra of the local welfare criterion
-(Proposition 7). Also the pointwise inequality behind Lemma 3.
+(Proposition 6). Also the pointwise inequality behind Lemma 3.
 -/
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
@@ -97,7 +97,7 @@ theorem entry_term_bound {A c ξ ω : ℝ} (hA : 0 < A) (hAc : A < c) (hc : c < 
     _ < 1 * (1 - ξ) := mul_lt_mul_of_pos_right hαA h1ξ
     _ = 1 - ξ := one_mul _
 
-/-- Proposition 7: the tangency condition gives the width of the gamble. -/
+/-- Proposition 6: the tangency condition gives the width of the gamble. -/
 theorem gamble_width {D P yH yL m : ℝ} (hD : 0 < D) (hP : 0 < P) (hH : 0 < yH) (hL : 0 < yL)
     (hm : m = 1 / yH) (htan : D / yH + P / yH ^ 2 = D / yL) :
     (yH - yL) / yH = 1 / (1 + D / (m * P)) := by
@@ -111,7 +111,7 @@ theorem gamble_width {D P yH yL m : ℝ} (hD : 0 < D) (hP : 0 < P) (hH : 0 < yH)
   field_simp
   ring
 
-/-- Proposition 7: the sign of the bracket, with `s = τ'_y(y_H)`, `m_H = 1 / y_H` and elasticity
+/-- Proposition 6: the sign of the bracket, with `s = τ'_y(y_H)`, `m_H = 1 / y_H` and elasticity
 `ε = y_H s / τ_H`. -/
 theorem local_criterion {s yH yL τH k : ℝ} (hs : 0 < s) (hH : 0 < yH) (hτ : 0 < τH) (hk : 0 < k)
     (hw : (yH - yL) / yH = 1 / k) :
