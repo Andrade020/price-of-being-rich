@@ -1,6 +1,7 @@
 """Reproduces the numbers in the tables of the paper and the main figures quoted in the text.
 
-Usage:  python reproduce.py            (tables 1 to 3 and the numbers of Sections 4, 6 and 7)
+Usage:  python reproduce.py            (tables 1 to 3 and the numbers of Sections 4 to 8)
+        python reproduce.py scope      (Corollary 3 and the cohort share of the gain only)
         python reproduce.py figures    (rebuilds the two figures; slower)
 Requires Python 3 with numpy, scipy and matplotlib. Run from this folder.
 """
@@ -63,6 +64,27 @@ def table_fee(q=0.01):
         print(f"  largest transfer, {rule} balance: {100 * e['R']:.2f}% at eta={res.x:.3f}, f={e['f']:.3f}")
 
 
+def scope(q=0.01):
+    """Section 8 (Corollary 3) and Section 6: peak wealth of the pursuer, density jump at the line,
+    and the share of the date-balance gain kept under cohort balance at the same effective taste."""
+    print("Section 8  theta, peak wealth of the pursuer / M, density just above / just below the line")
+    for th in (0.1, 0.2, 0.5, 1.0, 2.0):
+        p = P(theta=th)
+        m = critical(p, n=200)
+        s = pursue(p, m)
+        a, b = s["t1"], s["t2"]
+        x1, x2, x3 = s["x"]
+        W = wealth(p, m, x2, np.linspace(0, b - a, 200001))
+        K = 1 + p.r * m
+        below = 1 / (K - x1 * np.exp(p.g * a)) + 1 / (x3 - K)
+        above = 1 / (K - x2) + 1 / (x2 * np.exp(p.g * (b - a)) - K)
+        print(f"  {th:4.1f} {W.max() / m:8.5f} {above / below:7.3f}")
+    print("Section 6  eta, gain under date balance %, under cohort balance %, ratio, kappa")
+    for eta in (1.9, 1.7, 1.5, 1.3, 1.0, 0.68, 0.3, 0.1, 0.0):
+        d, c = fee(eta, q, "date"), fee(eta, q, "cohort")
+        print(f"  {eta:4.2f} {100 * d['R']:7.3f} {100 * c['R']:7.3f} {c['R'] / d['R']:7.4f} {c['kap']:7.4f}")
+
+
 def script(name, *calls):
     """runs functions of one of the library scripts and prints their output"""
     mod = __import__(name)
@@ -71,13 +93,16 @@ def script(name, *calls):
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["figures"]:
+    if sys.argv[1:] == ["scope"]:
+        scope()
+    elif sys.argv[1:] == ["figures"]:
         os.chdir(os.path.join(HERE, "code"))
         import runpy
         runpy.run_path("figures.py", run_name="__main__")
     else:
         table_theta()
         table_fee()
+        scope()
         print("Table 3, the switch for risk aversion 10 (Section 4), two incomes (Section 6)")
         script("careers_two_incomes", "part_a", "part_b", "part_c")
         print("Abundant status and the cohort denominator (Section 6 and supplement)")
