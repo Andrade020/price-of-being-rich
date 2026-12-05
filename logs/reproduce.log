@@ -1,0 +1,48 @@
+Table 1  theta, m_hat, tau_hat, entry, exit, jump at entry, cut in consumption (%)
+   0.1   11.72   0.357   30.6   52.8   1.39    2.3
+   0.2   15.24   0.380   31.2   54.7   1.62    4.6
+   0.5   22.79   0.395   33.0   57.5   2.14   10.9
+   1.0   32.00   0.389   35.4   59.5   2.85   19.2
+   2.0   45.78   0.363   38.6   61.1   4.10   30.9
+  peak wealth of the plain path: 4.7571
+Table 2  eta | date balance: f, M/M*, gain % | cohort balance: f, M/M*, gain %, kappa
+  1.9 | 0.262 0.976 0.26 | 0.262 0.975 0.10 0.3923
+  1.7 | 0.691 0.925 0.69 | 0.689 0.921 0.27 0.3987
+  1.5 | 1.012 0.869 1.01 | 1.006 0.864 0.41 0.4061
+  1.3 | 1.241 0.809 1.24 | 1.232 0.803 0.51 0.4145
+  slope dM/df at zero, date balance: -3.822
+  slope dM/df at zero, cohort balance: -4.101
+  largest transfer, date balance: 1.51% at eta=0.681, f=1.515
+  largest transfer, cohort balance: 0.70% at eta=0.390, f=1.448
+Table 3, the switch for risk aversion 10 (Section 4), two incomes (Section 6)
+A) tau_hat=0.362863 tau_H=0.476581 q_bar=0.220064 y_L/y_hat=0.740530 y_H/y_hat=1.302450 limit M^c/M*=1.350385
+  q=0.01: winners=0.0210 M^c/M*=1.3292 gain=0.0125%
+  q=0.05: winners=0.1049 M^c/M*=1.2508 gain=0.3015%
+  q=0.10: winners=0.2098 M^c/M*=1.1649 gain=1.1539%
+  q=0.20: winners=0.4197 M^c/M*=1.0242 gain=4.2885%
+  q=0.30: winners=0.6295 M^c/M*=0.9139 gain=9.1114%
+  q=0.35: winners=0.7344 M^c/M*=0.8671 gain=12.1128%
+B) switch at M=0.565019: tau interior=0.67228 tau until the end=0.68969
+  q=0.675: lines M=0.53560, 0.56502 (mixture 0.156 until the end), 0.59354
+C) few high incomes: low type marginal: M0=45.781 marginal=low fraction=0.015; with f=0.05: M=45.587
+     type low: change in utility per unit of fee = +0.2841
+     type high: change in utility per unit of fee = -0.9792
+C) many high incomes: high type marginal: M0=457.808 marginal=high fraction=0.276; with f=0.05: M=457.616
+     type low: change in utility per unit of fee = +0.2841
+     type high: change in utility per unit of fee = +0.0284
+  critical mass of the high type q/tau_hat=0.02756
+  mass=0.02480: M0=418.917 dM/df (steps 0.02 and 0.01)=-2.7025 -2.7014
+  mass=0.02753: M0=457.452 dM/df (steps 0.02 and 0.01)=-2.8553 -2.8543
+  mass=0.02759: M0=457.808 dM/df (steps 0.02 and 0.01)=-3.8240 -3.8228
+  mass=0.03031: M0=457.808 dM/df (steps 0.02 and 0.01)=-3.8240 -3.8228
+Abundant status and the cohort denominator (Section 6 and supplement)
+A) q=0.9 theta=2.0 cohort: tau_hat=0.3629; no fee M=5.0141 V=42.7957; with fee f=3.4767 R=2.8404 M=6.3164 V=40.8543; consumption-equivalent change=-6.60%
+A) q=0.9 theta=5.0 date: tau_hat=0.2944; no fee M=5.9711 V=108.0167; with fee f=21.5283 R=19.3755 M=33.5115 V=88.2772; consumption-equivalent change=-50.07%
+B) eta=4.999: kappa=0.0620 q*chi=0.0029 q*kappa*chi=0.0002
+B) eta=4.55: kappa=0.0628 q*chi=1.0006 q*kappa*chi=0.0629
+B) eta=4.0: kappa=0.0639 q*chi=1.6355 q*kappa*chi=0.1046
+B) eta=3.0: kappa=0.0666 q*chi=1.9364 q*kappa*chi=0.1290
+B) eta=2.0: kappa=0.0708 q*chi=1.7471 q*kappa*chi=0.1238
+B) eta=1.0: kappa=0.0790 q*chi=1.3321 q*kappa*chi=0.1053
+B) eta=0.5: kappa=0.0874 q*chi=1.0488 q*kappa*chi=0.0917
+B) largest q*kappa*chi on the grid: 0.1290

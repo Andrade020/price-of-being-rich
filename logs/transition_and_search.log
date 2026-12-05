@@ -1,0 +1,12 @@
+A) f=0.691445, new line 42.3472, original entry 38.62
+   age    5: non-pursuer +0.665% | pursuer +0.505%
+   age   20: non-pursuer +0.596% | pursuer -0.289%
+   age   30: non-pursuer +0.557% | pursuer -1.213%
+   age   39: non-pursuer +0.526% | pursuer -20.525%
+   age   45: non-pursuer +0.508% | pursuer -17.782%
+   age   55: non-pursuer +0.481% | pursuer -6.003%
+   age   59: non-pursuer +0.471% | pursuer +16.718%
+B) M=0.535599: solver=-1.285576950; 6001x6001 grid: interior=-1.285576979 at (5.546,18.220) until T=-1.285942446; plain=-1.718253; grid above the solver by -3.0e-08
+B) M=0.565019: solver=-1.327379389; 6001x6001 grid: interior=-1.327379433 at (5.831,18.452) until T=-1.327379406; plain=-1.718253; grid above the solver by -1.7e-08
+B) M=0.593541: solver=-1.367175492; 6001x6001 grid: interior=-1.367177867 at (6.102,18.774) until T=-1.367175496; plain=-1.718253; grid above the solver by -4.7e-09
+C) 25 draws: largest (q*kappa*chi - bound) = -2.229e-01 (should be negative)

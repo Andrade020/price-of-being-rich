@@ -1,0 +1,24 @@
+F) income of the last appendix: turning points at t=[0.18  0.284]; starts rising, ends rising
+D) high mass 0.02: m=33.0919; M' from the formula=-2.3127 (finite difference: -2.3148)
+E) theta=2.0: tau_H=0.4766 elasticity=0.8302 bound=2.3179
+E) theta=0.1: tau_H=0.3740 elasticity=1.4675 bound=16.3566
+C) cohort eta=0.001: f=1.04660
+C) cohort eta=0.05: f=1.18101
+C) cohort eta=0.2: f=1.34271
+C) cohort eta=0.39: f=1.44767
+C) cohort eta=0.5: f=1.48147
+C) cohort eta=0.68: f=1.50209
+C) cohort eta=0.8: f=1.49273
+C) cohort eta=1.2: f=1.31632
+   largest fee under cohort balance: f=1.5021 at eta=0.679 (f(0)=1.03222)
+B) 30 draws: smallest (a+b)/T=1.2064; largest kappa=0.9348
+   plain path q=0.02: (a+b)/T=1.2404
+   plain path q=0.3: (a+b)/T=1.2178
+   plain path q=0.7: (a+b)/T=1.1198
+   plain path q=0.98: (a+b)/T=1.0091
+A) theta=0.001: m_hat=5.182 tau_hat=0.1408
+A) theta=0.01: m_hat=6.524 tau_hat=0.2463
+A) theta=0.1: m_hat=11.721 tau_hat=0.3568
+A) theta=2.0: m_hat=45.781 tau_hat=0.3629
+A) theta=10.0: m_hat=101.379 tau_hat=0.2320
+   maximum of tau_hat=0.3951 at theta=0.567

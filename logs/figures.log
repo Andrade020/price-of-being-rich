@@ -1,0 +1,32 @@
+Pareto q=0.001: M closed form=1063.1307 numerical=1063.1307
+Pareto q=0.01: M closed form=336.1915 numerical=336.1915
+Pareto q=0.05: M closed form=150.3494 numerical=150.3494
+q/s=0.0073: p=0.015 M_with/M_without=1.335 consumption-equivalent gain=0.0001
+q/s=0.0363: p=0.076 M_with/M_without=1.277 consumption-equivalent gain=0.0016
+q/s=0.0907: p=0.190 M_with/M_without=1.180 consumption-equivalent gain=0.0096
+q/s=0.1814: p=0.381 M_with/M_without=1.048 consumption-equivalent gain=0.0357
+q/s=0.2721: p=0.571 M_with/M_without=0.942 consumption-equivalent gain=0.0761
+q/s=0.3447: p=0.723 M_with/M_without=0.872 consumption-equivalent gain=0.1178
+{
+ "m_hat": 45.780781726284594,
+ "at_m_hat": {
+  "t1": 38.62228197620452,
+  "t2": 61.11979890066262,
+  "tau": 0.36286317620093717
+ },
+ "jumps_at_m_hat": {
+  "x_before_entry": 0.6196915228807492,
+  "x_after_entry": 2.5426840010772893,
+  "x_before_exit": 3.160054330729835,
+  "x_after_exit": 53.68705443785793,
+  "K": 2.7955549080195916
+ },
+ "dissipation_log_points": 0.3692615552695229,
+ "hull_gaps_grid": [
+  [
+   0.7416803798033226,
+   1.297659428162088
+  ]
+ ]
+}
+careers {'y_L': np.float64(0.016175559270741813), 'y_hat': np.float64(0.0218432268365103), 'y_H': np.float64(0.028449709566729247), 'tau_H': np.float64(0.4765805205873892), 'p_bar': np.float64(0.46175640912767), 'q_bar': np.float64(0.22006410984662844)}
