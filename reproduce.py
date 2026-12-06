@@ -65,7 +65,7 @@ def table_fee(q=0.01):
 
 
 def scope(q=0.01):
-    """Section 8 (Corollary 3) and Section 6: peak wealth of the pursuer, density jump at the line,
+    """Sections 5 and 8 (Corollary 3) and Section 6: peak wealth of the pursuer, density jump at the line,
     and the share of the date-balance gain kept under cohort balance at the same effective taste."""
     print("Section 8  theta, peak wealth of the pursuer / M, density just above / just below the line")
     for th in (0.1, 0.2, 0.5, 1.0, 2.0):
