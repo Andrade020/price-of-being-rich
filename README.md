@@ -13,6 +13,7 @@ Requirements: Python 3 with numpy, scipy and matplotlib. Commands are run from t
 | Tables 1 and 2, slopes and largest transfers | `python reproduce.py` |
 | Table 3, the example with risk aversion 10, two incomes (Section 6 and Supplement S.6), abundant status | `python reproduce.py` |
 | Peak wealth of pursuers and density jump at the line (Corollary 3 in Section 5, numbers in Section 8); share of the gain kept under cohort balance (Sections 6 and 9) | `python reproduce.py scope` (log: `logs/scope.log`) |
+| Remark 1 (risk aversion 2: a higher line is left later) | `python reproduce.py remark1` (log: `logs/remark1.log`) |
 | Fee at effective taste zero (Section 6) and Supplement S.3 | `cd code && python fee_parametrization.py` |
 | Figures 1 and 2 (written to `figures/`) | `python reproduce.py figures` |
 | Supplement S.1 (300 draws, risk aversion above one) | `cd code && python sigma_draws.py 300 7` |

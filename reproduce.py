@@ -2,6 +2,7 @@
 
 Usage:  python reproduce.py            (tables 1 to 3 and the numbers of Sections 4 to 8)
         python reproduce.py scope      (Corollary 3 and the cohort share of the gain only)
+        python reproduce.py remark1    (the example with risk aversion 2 in Remark 1)
         python reproduce.py figures    (rebuilds the two figures; slower)
 Requires Python 3 with numpy, scipy and matplotlib. Run from this folder.
 """
@@ -16,7 +17,7 @@ from scipy.optimize import brentq, minimize_scalar
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "code"))
 from model import P, critical, plain, pursue, disc, wealth  # noqa: E402
-from fee_and_crra import pursue_fee, V0z                       # noqa: E402
+from fee_and_crra import pursue_fee, V0z, crra_pursue                       # noqa: E402
 
 
 def table_theta():
@@ -33,10 +34,33 @@ def table_theta():
     print(f"  peak wealth of the plain path: {plain(P())['Wmax']:.4f}")
 
 
+def quantile_zero(q, p):
+    """eta = 0: the line m_q(0) that the plain path is at or above for a share q of life,
+    and the two crossing dates"""
+    x0 = plain(p)["x0"]
+    tp = brentq(lambda u: p.r * wealth(p, 0.0, x0, u) + 1 - x0 * np.exp(p.g * u), 1.0, p.T - 1.0)
+    top = wealth(p, 0.0, x0, tp)
+
+    def dates(m):
+        g = lambda u: wealth(p, 0.0, x0, u) - m
+        return brentq(g, 0.0, tp, xtol=1e-13), brentq(g, tp, p.T, xtol=1e-13)
+
+    m = brentq(lambda m: (dates(m)[1] - dates(m)[0]) / p.T - q, 0.5 * top, top - 1e-12, xtol=1e-13)
+    a, b = dates(m)
+    return m, dict(t1=a, t2=b, tau=(b - a) / p.T)
+
+
 def fee(eta, q, rule, theta=2.0):
+    """equilibrium with a fee at effective taste eta (Theorem 4), for q below the critical
+    share at eta; at eta = 0 the line is the quantile of the plain path"""
     base = P(theta=theta)
-    m = critical(P(theta=eta), n=200)
-    s = pursue(P(theta=eta), m)
+    if eta == 0:
+        m, s = quantile_zero(q, base)
+    else:
+        m = critical(P(theta=eta), n=200)
+        s = pursue(P(theta=eta), m)
+        assert s["tau"] >= q, "q exceeds the critical share at this effective taste"
+    assert abs(s["tau"] - q) < 1e-9 or eta > 0
     pv = lambda u, v: (np.exp(-base.r * u) - np.exp(-base.r * v)) / base.r
     kap = 1.0 if rule == "date" else pv(s["t1"], s["t2"]) / (s["tau"] * pv(0, base.T))
     chi = (1 + base.r * m) * (1 - np.exp(eta - theta))
@@ -85,6 +109,15 @@ def scope(q=0.01):
         print(f"  {eta:4.2f} {100 * d['R']:7.3f} {100 * c['R']:7.3f} {c['R'] / d['R']:7.4f} {c['kap']:7.4f}")
 
 
+def remark1():
+    """Remark 1: with risk aversion 2 a higher line is left later (theta = 0.5)"""
+    p = P(theta=0.5)
+    print("Remark 1  sigma=2, theta=0.5: line, entry, exit, gain over the plain path")
+    for m in (10.0, 14.0):
+        (v, a, b), v0 = crra_pursue(p, 2.0, m)
+        print(f"  {m:5.1f} {a:8.4f} {b:8.4f} {v - v0:9.5f}")
+
+
 def script(name, *calls):
     """runs functions of one of the library scripts and prints their output"""
     mod = __import__(name)
@@ -95,6 +128,8 @@ def script(name, *calls):
 if __name__ == "__main__":
     if sys.argv[1:] == ["scope"]:
         scope()
+    elif sys.argv[1:] == ["remark1"]:
+        remark1()
     elif sys.argv[1:] == ["figures"]:
         os.chdir(os.path.join(HERE, "code"))
         import runpy
