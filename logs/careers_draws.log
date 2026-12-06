@@ -1,0 +1,19 @@
+  500 draws, 500 solved
+  1000 draws, 1000 solved
+  1500 draws, 1500 solved
+  2000 draws, 2000 solved
+  2500 draws, 2500 solved
+  3000 draws, 3000 solved
+  3500 draws, 3500 solved
+  4000 draws, 4000 solved
+  4500 draws, 4500 solved
+  5000 draws, 5000 solved
+solved 5000, unsolved 0 (seed 20261205)
+y(s) not monotone: 0
+tau_y not concave: 219;  q_bar > tau_hat: 130;  condition of Theorem 5(e) fails: 130
+negative gain from careers (relative < -1e-6): 0;  smallest relative gain: 5.753e-03
+  condition fails: {'r': 0.00826, 'rho': 0.003, 'T': 49.14157, 'theta': 7.96658, 'tau_hat': 0.22724, 'q_bar': np.float64(0.26176), 'tau_H': 0.51168, 'min_rel': 0.00732}
+  condition fails: {'r': 0.01901, 'rho': 0.01261, 'T': 43.29488, 'theta': 8.67985, 'tau_hat': 0.22613, 'q_bar': np.float64(0.24296), 'tau_H': 0.50474, 'min_rel': 0.00885}
+  condition fails: {'r': 0.07373, 'rho': 0.0136, 'T': 13.27025, 'theta': 7.30924, 'tau_hat': 0.21725, 'q_bar': np.float64(0.23325), 'tau_H': 0.47135, 'min_rel': 0.00738}
+  condition fails: {'r': 0.03694, 'rho': 0.02934, 'T': 24.18365, 'theta': 8.96167, 'tau_hat': 0.23019, 'q_bar': np.float64(0.24084), 'tau_H': 0.51022, 'min_rel': 0.00964}
+  condition fails: {'r': 0.01772, 'rho': 0.00309, 'T': 43.33053, 'theta': 6.88964, 'tau_hat': 0.22877, 'q_bar': np.float64(0.24475), 'tau_H': 0.48625, 'min_rel': 0.00756}

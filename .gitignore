@@ -2,4 +2,6 @@ __pycache__/
 *.pyc
 .lake/
 logs/*.json
+!logs/careers_draws.json
+!logs/sigma_draws.json
 figures/

@@ -1,0 +1,20 @@
+  25 economies; tau not monotone in 0.0%
+  50 economies; tau not monotone in 2.0%
+  75 economies; tau not monotone in 2.7%
+  100 economies; tau not monotone in 2.0%
+  125 economies; tau not monotone in 1.6%
+  150 economies; tau not monotone in 1.3%
+  175 economies; tau not monotone in 1.1%
+  200 economies; tau not monotone in 1.5%
+  225 economies; tau not monotone in 1.3%
+  250 economies; tau not monotone in 1.2%
+  275 economies; tau not monotone in 1.5%
+  300 economies; tau not monotone in 1.3%
+N=300 seed=7
+tau(M) not monotone (several lines for some q): 1.3%
+interior exit later at a higher line: 11.7%
+switch between leaving early and staying until the end: 7.0%
+width in q (sum of the rises of tau), non-monotone cases: median=0.0225 maximum=0.0377
+  sigma in [1,2): 68 economies, not monotone 0.0%, later exit 10.3%
+  sigma in [2,4): 90 economies, not monotone 0.0%, later exit 13.3%
+  sigma in [4,12): 142 economies, not monotone 2.8%, later exit 11.3%
