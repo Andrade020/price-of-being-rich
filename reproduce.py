@@ -138,7 +138,7 @@ if __name__ == "__main__":
         table_theta()
         table_fee()
         scope()
-        print("Table 3, the switch for risk aversion 10 (Section 4), two incomes (Section 6)")
+        print("Table 3, the switch for risk aversion 10 (Supplement S.1), two incomes (Section 6)")
         script("careers_two_incomes", "part_a", "part_b", "part_c")
         print("Abundant status and the cohort denominator (Section 6 and supplement)")
         script("abundant_status", "part_a", "part_b")
