@@ -19,7 +19,7 @@ Requirements: Python 3 with numpy, scipy and matplotlib. Commands are run from t
 | Supplement S.1 (300 draws, risk aversion above one) | `cd code && python sigma_draws.py 300 7` |
 | Supplement S.2 (5000 draws, risky careers) | `cd code && python careers_draws.py 5000 20261205` |
 | Supplement S.4, global search of Section 4, bound of Theorem 4(a) | `cd code && python transition_and_search.py` |
-| Numbers after Propositions 1, 3, 4 and 6; turning points in Appendix D | `cd code && python further_results.py` |
+| Numbers after Propositions 1, 3 and 4 and Proposition S.1; turning points in Appendix D | `cd code && python further_results.py` |
 | Supplement S.5 (finitely many agents, exact quantiles) | `cd code && python finite_population.py` |
 
 `python reproduce.py` takes more than ten minutes on a modest laptop, and the two sets of random draws take hours. Logs of the other runs are in `logs/`.
@@ -49,7 +49,7 @@ The files prove elementary algebraic and real-analysis steps used in the proofs.
 | | `mirrored_dates`, `sinh_mul_lt`, `mirrored_sum_lt_two` | Proposition 4: the step giving a + b > T |
 | | `sinh_div_lt`, `present_value_per_year` | Proposition 4: from a + b > T to kappa < 1 |
 | `Careers.lean` | `entry_term_bound` | Theorem 5(a), Appendix C: the final bound on the entry term |
-| | `gamble_width`, `local_criterion` | Proposition 6 |
+| | `gamble_width`, `local_criterion` | Proposition S.1 (supplement) |
 | | `log_stability`, `sqrt_sum_sq_le` | Lemma 3: the pointwise inequalities |
 
 ## License
